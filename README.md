@@ -18,6 +18,13 @@ An interactive web application that simulates dog adoption. Built using HTML, CS
 ## How to run
 Open `index.html` in a browser.
 
+## Screenshots
+
+![Home Page](screenshots/home.png)
+
+![Adoption Page](screenshots/adoption.png)
+
+
 ## Credits
 This project was built while following "HTML/CSS/JS Crash Course" by Colt Steele 
 (https://youtube.com/playlist?list=PLblA84xge2_y8F1K0wzPia9V_ULVcfg4k&si=GueLCDicRxK3Z5vN).
